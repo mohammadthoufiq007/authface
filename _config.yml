@@ -1,3 +1,9 @@
+<<<<<<< HEAD
+title: Authface Hackathon Proposal
+description: Secure offline facial-recognition and liveness for Datalake 3.0.
+markdown: kramdown
+theme: minima
+=======
 # _config.yml – GitHub Pages / Jekyll configuration
 
 title: Authface Hackathon Proposal
@@ -10,6 +16,7 @@ theme: minima          # <-- classic Jekyll theme
 # theme: jekyll-theme-minimal   # <-- minimalistic theme
 
 # Files / folders that should NOT be copied to the generated site
+>>>>>>> origin/main
 exclude:
   - DatalakeApp/
   - ml_pipeline/
@@ -18,8 +25,11 @@ exclude:
   - Authface_Hackathon.zip
   - README.md
   - RUN_INSTRUCTIONS.md
+<<<<<<< HEAD
+=======
   # If you have any README_*.md you *do* want to keep, remove the wildcard line
   # - README_*.md
 
+>>>>>>> origin/main
 plugins:
   - jekyll-seo-tag
