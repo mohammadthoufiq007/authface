@@ -1,4 +1,4 @@
-package com.authface
+package com.datalakeapp.authface
 
 import android.graphics.Bitmap
 import org.tensorflow.lite.Interpreter
